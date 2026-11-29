@@ -1,3 +1,4 @@
+// https://github.com/cn449/cp_template
 #pragma GCC optimize("O3")
 #pragma GCC optimize("unroll-loops")
 #include <iostream>
@@ -65,8 +66,6 @@ struct fastio {
 		cerr << fixed << setprecision(20);
 	}
 }fastio_;
-
-// https://github.com/cn449/cp_template
 
 namespace rdv {
 	random_device seed_gen;
